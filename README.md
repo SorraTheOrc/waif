@@ -1,3 +1,7 @@
+ARCHIVED: We decided to split the workflow management from the agent definitions and skills. This allows them to evolve independently as well as pick and mix. See http://github.com/TheWizardsCode/ContextHub for the memory and workflow management and http://github.com/SorraTheOrc/SorraAgents for the agent definitions and skills we use.
+
+
+
 # WAIF
 
 WAIF is a repo-first workflow tool intended to help humans make sense of the jumble that “vibe coding” produces.
